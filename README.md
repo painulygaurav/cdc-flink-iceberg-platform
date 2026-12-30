@@ -44,7 +44,7 @@ Mirrors the core ingestion architecture of modern big-tech data platforms—focu
 
 ## Getting Started
 ```bash
-git clone https://github.com/<your-username>/cdc-to-lakehouse-platform.git
+git clone https://github.com/<your-username>/cdc-flink-iceberg-platform.git
 cd cdc-to-lakehouse-platform
 
 # 1. Start the local data stack
